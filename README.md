@@ -27,6 +27,18 @@ The masked-lms contexts are annotated for sentiment (positive, negative, neutral
 
 All culturally-grounded contexts are parallel (provided in Arabic and English versions).
 
+## Fine-tuned NER Models
+
+The fine-tuned Arabic NER models based on XLMR-Large have been uploaded to huggingface:
+
+Names and Author names: https://huggingface.co/tareknaous/xlmr-large-ar-ner-per
+
+Locations: https://huggingface.co/tareknaous/xlmr-large-ar-ner-loc 
+
+Food and Beverage: https://huggingface.co/tareknaous/xlmr-large-ar-ner-food 
+
+Sports Clubs: https://huggingface.co/tareknaous/xlmr-large-ar-ner-sportsclubs 
+
 ## Citation
 ```
 @article{naous2025origin,
